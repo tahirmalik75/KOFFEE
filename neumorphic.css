@@ -1,0 +1,37 @@
+body {
+  background: #e0e5ec;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.card.neumorphic {
+  border-radius: 20px;
+  background: #e0e5ec;
+  box-shadow: 10px 10px 30px #bec8d2,
+              -10px -10px 30px #ffffff;
+  padding: 30px;
+  border: none;
+}
+
+input.form-control {
+  border-radius: 12px;
+  background: #e0e5ec;
+  box-shadow: inset 5px 5px 10px #bec8d2,
+              inset -5px -5px 10px #ffffff;
+  border: none;
+  outline: none;
+}
+
+.btn-neumorphic {
+  border-radius: 50px;
+  background: #e0e5ec;
+  box-shadow: 5px 5px 15px #bec8d2,
+              -5px -5px 15px #ffffff;
+  border: none;
+  padding: 10px 30px;
+  font-weight: bold;
+}
+
+.btn-neumorphic:hover {
+  box-shadow: inset 5px 5px 15px #bec8d2,
+              inset -5px -5px 15px #ffffff;
+}

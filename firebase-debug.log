@@ -1,0 +1,58 @@
+[debug] [2025-06-17T10:38:00.955Z] ----------------------------------------------------------------------
+[debug] [2025-06-17T10:38:00.958Z] Command:       C:\Program Files\nodejs\node.exe C:\Users\Laptop Mart\AppData\Roaming\npm\node_modules\firebase-tools\lib\bin\firebase.js init
+[debug] [2025-06-17T10:38:00.959Z] CLI Version:   14.7.0
+[debug] [2025-06-17T10:38:00.959Z] Platform:      win32
+[debug] [2025-06-17T10:38:00.959Z] Node Version:  v22.16.0
+[debug] [2025-06-17T10:38:00.959Z] Time:          Tue Jun 17 2025 15:38:00 GMT+0500 (Pakistan Standard Time)
+[debug] [2025-06-17T10:38:00.960Z] ----------------------------------------------------------------------
+[debug] 
+[debug] [2025-06-17T10:38:00.962Z] >>> [apiv2][query] GET https://firebase-public.firebaseio.com/cli.json [none]
+[debug] [2025-06-17T10:38:01.041Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2025-06-17T10:38:01.041Z] > authorizing via signed-in user (sunny75277@gmail.com)
+[info] 
+     ######## #### ########  ######## ########     ###     ######  ########
+     ##        ##  ##     ## ##       ##     ##  ##   ##  ##       ##
+     ######    ##  ########  ######   ########  #########  ######  ######
+     ##        ##  ##    ##  ##       ##     ## ##     ##       ## ##
+     ##       #### ##     ## ######## ########  ##     ##  ######  ########
+
+You're about to initialize a Firebase project in this directory:
+
+  C:\xampp\htdocs\Koffee
+
+Before we get started, keep in mind:
+
+  * You are currently outside your home directory
+
+[debug] [2025-06-17T10:38:02.498Z] <<< [apiv2][status] GET https://firebase-public.firebaseio.com/cli.json 200
+[debug] [2025-06-17T10:38:02.498Z] <<< [apiv2][body] GET https://firebase-public.firebaseio.com/cli.json {"cloudBuildErrorAfter":1594252800000,"cloudBuildWarnAfter":1590019200000,"defaultNode10After":1594252800000,"minVersion":"3.0.5","node8DeploysDisabledAfter":1613390400000,"node8RuntimeDisabledAfter":1615809600000,"node8WarnAfter":1600128000000}
+[info] 
+=== Project Setup
+[info] 
+[info] First, let's associate this project directory with a Firebase project.
+[info] You can create multiple project aliases by running firebase use --add, 
+[info] but for now we'll just set up a default project.
+[info] 
+[debug] [2025-06-17T10:38:39.340Z] Checked if tokens are valid: false, expires at: 1749797105851
+[debug] [2025-06-17T10:38:39.340Z] Checked if tokens are valid: false, expires at: 1749797105851
+[debug] [2025-06-17T10:38:39.341Z] > refreshing access token with scopes: []
+[debug] [2025-06-17T10:38:39.343Z] >>> [apiv2][query] POST https://www.googleapis.com/oauth2/v3/token [none]
+[debug] [2025-06-17T10:38:39.344Z] >>> [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-06-17T10:38:41.730Z] <<< [apiv2][status] POST https://www.googleapis.com/oauth2/v3/token 200
+[debug] [2025-06-17T10:38:41.730Z] <<< [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-06-17T10:38:41.750Z] >>> [apiv2][query] GET https://firebase.googleapis.com/v1beta1/projects pageSize=100
+[debug] [2025-06-17T10:38:43.166Z] <<< [apiv2][status] GET https://firebase.googleapis.com/v1beta1/projects 200
+[debug] [2025-06-17T10:38:43.166Z] <<< [apiv2][body] GET https://firebase.googleapis.com/v1beta1/projects [omitted]
+[info] i  Using project koffee-5d892 (koffee) 
+[info] 
+=== Hosting Setup
+[debug] [2025-06-17T10:38:45.865Z] Checked if tokens are valid: true, expires at: 1750160320731
+[debug] [2025-06-17T10:38:45.865Z] Checked if tokens are valid: true, expires at: 1750160320731
+[debug] [2025-06-17T10:38:45.865Z] >>> [apiv2][query] GET https://firebase.googleapis.com/v1beta1/projects/koffee-5d892 [none]
+[debug] [2025-06-17T10:38:47.001Z] <<< [apiv2][status] GET https://firebase.googleapis.com/v1beta1/projects/koffee-5d892 200
+[debug] [2025-06-17T10:38:47.002Z] <<< [apiv2][body] GET https://firebase.googleapis.com/v1beta1/projects/koffee-5d892 {"projectId":"koffee-5d892","projectNumber":"683426804912","displayName":"koffee","name":"projects/koffee-5d892","resources":{"hostingSite":"koffee-5d892"},"state":"ACTIVE","etag":"1_b5d4a241-f01f-40eb-8356-cd668e8388c4"}
+[info] 
+[info] Your public directory is the folder (relative to your project directory) that
+[info] will contain Hosting assets to be uploaded with firebase deploy. If you
+[info] have a build process for your assets, use your build's output directory.
+[info] 

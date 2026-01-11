@@ -1,6 +1,6 @@
 <?php
 $host = "localhost";
-$db = "user_auth";
+$db = "coffee_shop";
 $user = "root"; // use your DB username
 $pass = "";     // use your DB password
 
